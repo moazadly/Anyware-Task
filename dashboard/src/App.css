@@ -1,0 +1,9 @@
+.gradient-text {
+  font-size: 48px;
+  font-weight: bold;
+  background: linear-gradient(to left, #0d47a1, #1976d2, #42a5f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
